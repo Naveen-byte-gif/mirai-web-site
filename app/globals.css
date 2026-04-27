@@ -1,0 +1,811 @@
+/* ============================================================
+   Mirai — Dark Glass / Neon-Blue Design System
+   Built on top of Bootstrap 5
+   ============================================================ */
+
+:root {
+  --mirai-bg: #0B0F1A;
+  --mirai-bg-elev: #131826;
+  --mirai-card: rgba(255, 255, 255, 0.04);
+  --mirai-border: rgba(255, 255, 255, 0.08);
+  --mirai-text: #F1F5FA;
+  --mirai-text-muted: rgba(241, 245, 250, 0.65);
+  --mirai-text-subtle: rgba(241, 245, 250, 0.55);
+
+  --mirai-accent: #4F8CFF;
+  --mirai-accent-2: #8B5CF6;
+  --mirai-gradient: linear-gradient(135deg, #4F8CFF 0%, #8B5CF6 100%);
+  --mirai-gradient-cta: linear-gradient(120deg, #1F2A57 0%, #4F8CFF 50%, #8B5CF6 100%);
+
+  --mirai-glow: 0 0 40px -8px rgba(79, 140, 255, 0.55);
+  --mirai-neon: 0 0 0 1px rgba(79, 140, 255, 0.4),
+    0 12px 40px -10px rgba(79, 140, 255, 0.55);
+  --mirai-shadow-card: 0 8px 24px -8px rgba(0, 0, 0, 0.5);
+  --mirai-shadow-elev: 0 24px 60px -20px rgba(0, 0, 0, 0.6);
+}
+
+/* ===== Bootstrap variable overrides ===== */
+:root {
+  --bs-body-bg: var(--mirai-bg);
+  --bs-body-color: var(--mirai-text);
+  --bs-primary: #4F8CFF;
+  --bs-primary-rgb: 79, 140, 255;
+  --bs-border-color: var(--mirai-border);
+  --bs-link-color: #79A8FF;
+  --bs-link-hover-color: #A5C2FF;
+}
+
+html,
+body {
+  background: var(--mirai-bg);
+  color: var(--mirai-text);
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  scroll-behavior: smooth;
+}
+
+body {
+  background-image:
+    radial-gradient(ellipse 60% 50% at 10% 0%, rgba(79, 140, 255, 0.18) 0%, transparent 60%),
+    radial-gradient(ellipse 50% 40% at 90% 100%, rgba(139, 92, 246, 0.15) 0%, transparent 60%);
+  background-attachment: fixed;
+  min-height: 100vh;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5 {
+  font-family: 'Sora', 'Inter', -apple-system, sans-serif;
+  font-weight: 700;
+  letter-spacing: -0.025em;
+}
+
+h1 {
+  font-size: clamp(2.5rem, 5vw, 4.5rem);
+  line-height: 1.05;
+}
+
+h2 {
+  font-size: clamp(2rem, 3.5vw, 3.25rem);
+}
+
+h3 {
+  font-size: 1.25rem;
+}
+
+a {
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+/* ===== Glass utilities ===== */
+.mirai-glass {
+  background: var(--mirai-card);
+  backdrop-filter: blur(14px) saturate(140%);
+  -webkit-backdrop-filter: blur(14px) saturate(140%);
+  border: 1px solid var(--mirai-border);
+  border-radius: 1rem;
+}
+
+.mirai-glass-strong {
+  background: rgba(255, 255, 255, 0.06);
+  backdrop-filter: blur(20px) saturate(160%);
+  -webkit-backdrop-filter: blur(20px) saturate(160%);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.text-gradient {
+  background: var(--mirai-gradient);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  display: inline-block;
+}
+
+.text-muted-mirai {
+  color: var(--mirai-text-muted) !important;
+}
+
+.text-subtle {
+  color: var(--mirai-text-subtle) !important;
+}
+
+.mirai-eyebrow {
+  display: inline-block;
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  color: var(--mirai-accent);
+}
+
+.mirai-eyebrow-pill {
+  display: inline-block;
+  padding: 0.4rem 1rem;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid var(--mirai-border);
+  backdrop-filter: blur(10px);
+  font-size: 0.7rem;
+  font-weight: 500;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--mirai-text-muted);
+}
+
+/* ===== Buttons ===== */
+.btn-mirai {
+  background: var(--mirai-gradient);
+  color: #0B0F1A;
+  font-weight: 600;
+  border: none;
+  padding: 0.75rem 1.75rem;
+  border-radius: 0.625rem;
+  box-shadow: var(--mirai-glow);
+  transition: all 0.25s ease;
+}
+
+.btn-mirai:hover {
+  transform: translateY(-2px) scale(1.02);
+  color: #0B0F1A;
+  box-shadow: var(--mirai-neon);
+}
+
+.btn-mirai-outline {
+  background: rgba(255, 255, 255, 0.05);
+  color: var(--mirai-text);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  font-weight: 500;
+  padding: 0.75rem 1.75rem;
+  border-radius: 0.625rem;
+  backdrop-filter: blur(10px);
+  transition: all 0.25s ease;
+}
+
+.btn-mirai-outline:hover {
+  background: rgba(255, 255, 255, 0.1);
+  color: var(--mirai-text);
+  border-color: rgba(255, 255, 255, 0.3);
+}
+
+/* ===== Navbar ===== */
+.mirai-navbar {
+  position: sticky;
+  top: 0;
+  z-index: 1030;
+  background: transparent;
+  border-bottom: 1px solid transparent;
+  transition: all 0.3s ease;
+  padding: 0.75rem 0;
+}
+
+.mirai-navbar.scrolled {
+  background: rgba(11, 15, 26, 0.7);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border-bottom: 1px solid var(--mirai-border);
+}
+
+.mirai-navbar .nav-link {
+  color: var(--mirai-text-muted) !important;
+  font-weight: 500;
+  font-size: 0.9rem;
+  padding: 0.5rem 0.85rem !important;
+  transition: color 0.2s;
+}
+
+.mirai-navbar .nav-link:hover,
+.mirai-navbar .nav-link.active {
+  color: var(--mirai-text) !important;
+}
+
+.mirai-logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-family: 'Sora', sans-serif;
+  font-weight: 700;
+  font-size: 1.15rem;
+  color: var(--mirai-text) !important;
+}
+
+.mirai-logo-mark {
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+  background: var(--mirai-gradient);
+  color: #0B0F1A;
+  box-shadow: var(--mirai-glow);
+  transition: transform 0.25s;
+}
+
+.mirai-logo:hover .mirai-logo-mark {
+  transform: scale(1.08);
+}
+
+/* ===== Hero ===== */
+.mirai-hero {
+  position: relative;
+  overflow: hidden;
+  padding: 7rem 0 6rem;
+  background:
+    radial-gradient(ellipse 80% 60% at 50% 0%, rgba(79, 140, 255, 0.3) 0%, transparent 60%),
+    radial-gradient(ellipse 70% 50% at 80% 100%, rgba(139, 92, 246, 0.25) 0%, transparent 60%);
+}
+
+.mirai-hero-grid {
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.04) 1px, transparent 1px);
+  background-size: 48px 48px;
+  -webkit-mask-image: radial-gradient(ellipse 70% 60% at 50% 30%, black 30%, transparent 80%);
+  mask-image: radial-gradient(ellipse 70% 60% at 50% 30%, black 30%, transparent 80%);
+  pointer-events: none;
+}
+
+.mirai-blob {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(80px);
+  opacity: 0.5;
+  pointer-events: none;
+  animation: mirai-float 6s ease-in-out infinite;
+}
+
+.mirai-blob-1 {
+  width: 280px;
+  height: 280px;
+  background: #4F8CFF;
+  top: 10%;
+  left: -60px;
+}
+
+.mirai-blob-2 {
+  width: 320px;
+  height: 320px;
+  background: #8B5CF6;
+  bottom: 0;
+  right: -80px;
+  animation-delay: 2s;
+}
+
+/* ===== Service / feature cards ===== */
+.mirai-card {
+  position: relative;
+  padding: 1.75rem;
+  border-radius: 1rem;
+  background: var(--mirai-card);
+  border: 1px solid var(--mirai-border);
+  backdrop-filter: blur(14px);
+  transition: all 0.3s ease;
+  height: 100%;
+  overflow: hidden;
+}
+
+.mirai-card::before {
+  content: '';
+  position: absolute;
+  inset: -1px;
+  border-radius: 1rem;
+  background: var(--mirai-gradient);
+  opacity: 0;
+  filter: blur(20px);
+  transition: opacity 0.4s;
+  z-index: -1;
+}
+
+.mirai-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--mirai-neon);
+}
+
+.mirai-card:hover::before {
+  opacity: 0.2;
+}
+
+.mirai-icon {
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  background: var(--mirai-gradient);
+  color: #0B0F1A;
+  box-shadow: var(--mirai-glow);
+  margin-bottom: 1.25rem;
+  transition: transform 0.3s;
+}
+
+.mirai-card:hover .mirai-icon {
+  transform: scale(1.1) rotate(3deg);
+}
+
+/* ===== CTA banner ===== */
+.mirai-cta {
+  position: relative;
+  overflow: hidden;
+  padding: 4rem 2rem;
+  border-radius: 1.5rem;
+  background: var(--mirai-gradient-cta);
+  color: white;
+  text-align: center;
+  box-shadow: var(--mirai-shadow-elev);
+}
+
+.mirai-cta::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.06) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.06) 1px, transparent 1px);
+  background-size: 48px 48px;
+  opacity: 0.4;
+}
+
+/* ===== Section spacing ===== */
+.mirai-section {
+  padding: 5rem 0;
+}
+
+.mirai-section-muted {
+  background: rgba(255, 255, 255, 0.015);
+}
+
+/* ===== Footer ===== */
+.mirai-footer {
+  background: rgba(255, 255, 255, 0.02);
+  border-top: 1px solid var(--mirai-border);
+  padding: 4rem 0 1.5rem;
+  margin-top: 4rem;
+}
+
+.mirai-footer h6 {
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--mirai-text-subtle);
+  margin-bottom: 1.25rem;
+}
+
+.mirai-footer a {
+  color: var(--mirai-text-muted);
+  transition: color 0.2s;
+}
+
+.mirai-footer a:hover {
+  color: var(--mirai-accent);
+}
+
+.mirai-social {
+  display: inline-grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+  border: 1px solid var(--mirai-border);
+  color: var(--mirai-text-muted);
+  margin-right: 0.5rem;
+  transition: all 0.25s;
+}
+
+.mirai-social:hover {
+  color: var(--mirai-accent);
+  border-color: var(--mirai-accent);
+  box-shadow: var(--mirai-glow);
+}
+
+/* ===== Form ===== */
+.mirai-input {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid var(--mirai-border);
+  color: var(--mirai-text);
+  border-radius: 0.625rem;
+  padding: 0.75rem 1rem;
+}
+
+.mirai-input:focus {
+  background: rgba(255, 255, 255, 0.07);
+  border-color: var(--mirai-accent);
+  color: var(--mirai-text);
+  box-shadow: 0 0 0 3px rgba(79, 140, 255, 0.2);
+  outline: none;
+}
+
+.mirai-input::placeholder {
+  color: var(--mirai-text-subtle);
+}
+
+/* ===== Dropdown Overrides ===== */
+.dropdown-menu.mirai-glass-strong {
+  padding: 0.5rem;
+  margin-top: 0.75rem;
+  min-width: 200px;
+  box-shadow: var(--mirai-shadow-elev);
+}
+
+.dropdown-item {
+  color: var(--mirai-text-muted) !important;
+  font-size: 0.9rem;
+  font-weight: 500;
+  padding: 0.65rem 1rem;
+  border-radius: 0.5rem;
+  transition: all 0.2s ease;
+}
+
+.dropdown-item:hover,
+.dropdown-item:focus {
+  background: rgba(255, 255, 255, 0.08);
+  color: var(--mirai-text) !important;
+}
+
+.dropdown-item.active {
+  background: var(--mirai-gradient);
+  color: #0B0F1A !important;
+}
+
+/* ===== Animations ===== */
+@keyframes mirai-float {
+
+  0%,
+  100% {
+    transform: translate(0, 0);
+  }
+
+  50% {
+    transform: translate(10px, -20px);
+  }
+}
+
+@keyframes mirai-fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.mirai-fade-up {
+  animation: mirai-fade-up 0.7s ease-out both;
+}
+
+.mirai-fade-up-delay-1 {
+  animation-delay: 0.1s;
+}
+
+.mirai-fade-up-delay-2 {
+  animation-delay: 0.2s;
+}
+
+.mirai-fade-up-delay-3 {
+  animation-delay: 0.3s;
+}
+
+/* Scroll-reveal (uses IntersectionObserver in Navbar.tsx) */
+.mirai-reveal {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: all 0.7s ease-out;
+}
+
+.mirai-reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Trust logos strip */
+.mirai-trust {
+  padding: 2.5rem 0;
+  border-block: 1px solid var(--mirai-border);
+  background: rgba(255, 255, 255, 0.015);
+  overflow: hidden;
+}
+
+/* Outer wrapper: masks the scrolling track + adds fade edges */
+.mirai-trust-track-wrapper {
+  overflow: hidden;
+  -webkit-mask-image: linear-gradient(
+    to right,
+    transparent 0%,
+    black 10%,
+    black 90%,
+    transparent 100%
+  );
+  mask-image: linear-gradient(
+    to right,
+    transparent 0%,
+    black 10%,
+    black 90%,
+    transparent 100%
+  );
+}
+
+/* The scrolling flex track — two sets of 8 logos = 16 items */
+.mirai-trust-track {
+  display: flex;
+  align-items: center;
+  gap: 3rem;
+  width: max-content;
+  animation: mirai-scroll 28s linear infinite;
+}
+
+.mirai-trust-track:hover {
+  animation-play-state: paused;
+}
+
+/* Individual logo cell */
+.mirai-trust-logo {
+  flex: 0 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.65rem 1.25rem;
+  border-radius: 0.75rem;
+  border: 1px solid var(--mirai-border);
+  background: rgba(255, 255, 255, 0.025);
+  opacity: 0.75;
+  transition: opacity 0.25s ease, border-color 0.25s ease, transform 0.25s ease;
+  cursor: default;
+  min-width: 110px;
+}
+
+.mirai-trust-logo:hover {
+  opacity: 1;
+  border-color: rgba(255, 255, 255, 0.18);
+  transform: translateY(-2px);
+}
+
+.mirai-trust-label {
+  font-family: 'Sora', 'Inter', sans-serif;
+  font-size: 0.65rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--mirai-text-muted);
+  white-space: nowrap;
+}
+
+@keyframes mirai-scroll {
+  0%   { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+/* Product Grid */
+.mirai-products-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1.5rem;
+}
+
+@media (max-width: 768px) {
+  .mirai-products-grid {
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 1.25rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .mirai-products-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ===== Products UI ===== */
+.product-category-card {
+  text-decoration: none;
+  color: inherit;
+  display: block;
+  transition: transform 0.3s ease;
+}
+
+.product-category-card:hover {
+  transform: translateY(-8px);
+}
+
+.product-category-card:hover .mirai-glass {
+  border-color: rgba(255, 255, 255, 0.2);
+  box-shadow: 0 20px 40px -10px rgba(0, 0, 0, 0.5);
+}
+
+.brand-chip {
+  font-size: 0.7rem;
+  padding: 0.25rem 0.6rem;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 4px;
+  color: var(--mirai-text-subtle);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.border-white-10 {
+  border-color: rgba(255, 255, 255, 0.08) !important;
+}
+
+.brand-item:last-child {
+  border-bottom: none !important;
+}
+
+/* ===== Products UI V2 ===== */
+.product-card-v2 {
+  text-decoration: none;
+  color: inherit;
+  display: block;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.product-card-v2:hover {
+  transform: translateY(-8px);
+}
+
+.product-card-v2:hover .mirai-glass {
+  background: rgba(255, 255, 255, 0.07);
+  border-color: rgba(255, 255, 255, 0.2);
+  box-shadow: 0 20px 40px -10px rgba(0, 0, 0, 0.5);
+}
+
+.product-card-v2:hover .bi-chevron-right {
+  transform: translateX(4px);
+}
+
+.bi-chevron-right {
+  transition: transform 0.3s ease;
+}
+
+.brand-chip-v2 {
+  font-size: 0.65rem;
+  padding: 0.2rem 0.5rem;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 4px;
+  color: var(--mirai-text-muted);
+  font-weight: 500;
+}
+
+.bg-white-5 {
+  background: rgba(255, 255, 255, 0.05) !important;
+}
+
+/* ===== Solutions UI ===== */
+.solution-card {
+  text-decoration: none;
+  color: inherit;
+  display: block;
+  transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.solution-card:hover {
+  transform: translateY(-10px);
+}
+
+.solution-card:hover .mirai-glass {
+  background: rgba(255, 255, 255, 0.07);
+  border-color: rgba(255, 255, 255, 0.2);
+  box-shadow: 0 30px 60px -15px rgba(0, 0, 0, 0.6);
+}
+
+.solution-card:hover .bi-chevron-right {
+  transform: translateX(4px);
+}
+
+.bi-chevron-right {
+  transition: transform 0.3s ease;
+}
+
+
+
+
+
+
+/* Background Animations */
+.mirai-hero-animate {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 0;
+  overflow: hidden;
+  filter: blur(80px);
+  opacity: 0.4;
+}
+
+.animate-blob {
+  position: absolute;
+  width: 400px;
+  height: 400px;
+  border-radius: 50%;
+  background: var(--mirai-gradient);
+  animation: blob-move 20s infinite alternate ease-in-out;
+}
+
+.blob-1 {
+  top: -100px;
+  left: -100px;
+  background: rgba(79, 140, 255, 0.3);
+}
+
+.blob-2 {
+  bottom: -100px;
+  right: -100px;
+  background: rgba(139, 92, 246, 0.3);
+  animation-delay: -5s;
+}
+
+.blob-3 {
+  top: 40%;
+  left: 30%;
+  background: rgba(52, 211, 153, 0.2);
+  animation-delay: -10s;
+}
+
+@keyframes blob-move {
+  0% {
+    transform: translate(0, 0) scale(1);
+  }
+
+  33% {
+    transform: translate(100px, 50px) scale(1.1);
+  }
+
+  66% {
+    transform: translate(-50px, 100px) scale(0.9);
+  }
+
+  100% {
+    transform: translate(0, 0) scale(1);
+  }
+}
+
+/* ===== Product Image Card Styles ===== */
+.product-card-v2 .mirai-glass {
+  padding: 0 !important;
+  overflow: hidden;
+}
+
+.product-card-image-wrapper {
+  position: relative;
+  height: 220px;
+  overflow: hidden;
+  border-bottom: 1px solid var(--mirai-border);
+}
+
+.product-card-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s cubic-bezier(0.2, 0, 0.2, 1);
+}
+
+.product-card-v2:hover .product-card-image {
+  transform: scale(1.08);
+}
+
+.product-card-image-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to bottom, transparent 40%, rgba(11, 15, 26, 0.9) 100%);
+  display: flex;
+  align-items: flex-end;
+  padding: 1.5rem;
+}
+
+.product-card-body {
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  height: calc(100% - 220px);
+}
