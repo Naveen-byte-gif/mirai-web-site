@@ -4,13 +4,24 @@ import CtaBanner from "@/components/CtaBanner";
 import Image from "next/image";
 
 export const metadata: Metadata = {
-  title: "Cloud Services in Hyderabad – Secure, Scalable & Cost-Optimized Solutions",
+  title: "Cloud Solutions Company in India | Cloud Migration Services Hyderabad",
   description:
-    "Transform your business with advanced cloud computing services in Hyderabad, Miyapur, and across India. We deliver AWS, Azure, and Google Cloud solutions tailored for performance, security, and growth.",
-  keywords: "Cloud Services Hyderabad, AWS Hyderabad, Azure Solutions, Google Cloud Services, Cloud Infrastructure, Disaster Recovery Hyderabad",
-  openGraph: { 
-    title: "Cloud Services in Hyderabad — Mirai Cloud IT Services", 
-    description: "Secure, Scalable & Cost-Optimized Cloud Solutions for Modern Businesses." 
+    "Mirai is a leading cloud solutions company in India, offering expert cloud migration services in Hyderabad and affordable cloud solutions for startups India, including benefits of cloud backup for small business.",
+  keywords: [
+    "Cloud solutions company in India",
+    "Cloud migration services Hyderabad",
+    "AWS cloud consulting services India",
+    "Azure cloud services provider Hyderabad",
+    "Google Cloud services company India",
+    "Cloud backup solutions for business",
+    "Cloud infrastructure management services",
+    "Hybrid cloud solutions provider",
+    "affordable cloud solutions for startups India",
+    "benefits of cloud backup for small business",
+  ],
+  openGraph: {
+    title: "Cloud Solutions Company in India — Mirai Cloud IT Services",
+    description: "Expert Cloud Migration, Consulting & Infrastructure Management for Businesses.",
   },
 };
 

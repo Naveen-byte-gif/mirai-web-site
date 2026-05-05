@@ -3,13 +3,21 @@ import Hero from "@/components/Hero";
 import Image from "next/image";
 
 export const metadata: Metadata = {
-  title: "Networking Services in Hyderabad – Secure, Fast & Scalable IT Infrastructure",
+  title: "Network Setup Services Hyderabad | Office Network Installation Company",
   description:
-    "Enhance your business connectivity with expert networking solutions in Hyderabad, Miyapur, Kukatpally & across India. We design, deploy, and manage high-performance networks.",
-  keywords: "Networking Services Hyderabad, Network Security, Firewall Setup, WiFi Solutions, VPN Remote Access, IT Infrastructure",
-  openGraph: { 
-    title: "Networking Services in Hyderabad — Mirai Cloud IT Services", 
-    description: "Secure, Fast & Scalable Networking Solutions for Modern Enterprises." 
+    "Mirai offers expert network setup services in Hyderabad, including office network installation, structured cabling, enterprise networking solutions, and LAN/WAN setup for businesses in India.",
+  keywords: [
+    "Network setup services Hyderabad",
+    "Office network installation company",
+    "Structured cabling services India",
+    "Enterprise networking solutions",
+    "LAN WAN setup services",
+    "Network monitoring services provider",
+    "Wireless networking solutions business",
+  ],
+  openGraph: {
+    title: "Network Setup Services Hyderabad — Mirai Cloud IT Services",
+    description: "Secure, Fast & Scalable Networking Solutions for Modern Enterprises.",
   },
 };
 

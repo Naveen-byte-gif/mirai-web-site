@@ -794,10 +794,95 @@ a {
   transform: scale(1.08);
 }
 
-.product-card-image-overlay {
+/* ===== Service Card Modern Upgrade ===== */
+.service-card-modern {
+  position: relative;
+  padding: 2.5rem 2rem;
+  border-radius: 1.5rem;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(16px);
+  transition: all 0.4s cubic-bezier(0.2, 0, 0.2, 1);
+  overflow: hidden;
+  height: 100%;
+}
+
+.service-card-modern::before {
+  content: '';
   position: absolute;
-  inset: 0;
-  background: linear-gradient(to bottom, transparent 40%, rgba(11, 15, 26, 0.9) 100%);
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: radial-gradient(circle at top right, rgba(79, 140, 255, 0.15), transparent 70%);
+  opacity: 0;
+  transition: opacity 0.4s ease;
+}
+
+.service-card-modern:hover {
+  transform: translateY(-8px);
+  border-color: rgba(79, 140, 255, 0.3);
+  background: rgba(255, 255, 255, 0.05);
+  box-shadow: 0 20px 40px -10px rgba(0, 0, 0, 0.5), 0 0 20px -5px rgba(79, 140, 255, 0.2);
+}
+
+.service-card-modern:hover::before {
+  opacity: 1;
+}
+
+.service-icon-box {
+  width: 56px;
+  height: 56px;
+  border-radius: 16px;
+  background: rgba(79, 140, 255, 0.1);
+  color: var(--mirai-accent);
+  display: grid;
+  place-items: center;
+  margin-bottom: 1.5rem;
+  border: 1px solid rgba(79, 140, 255, 0.2);
+  transition: all 0.4s ease;
+}
+
+.service-card-modern:hover .service-icon-box {
+  transform: scale(1.1) rotate(5deg);
+  background: var(--mirai-gradient);
+  color: #0B0F1A;
+  box-shadow: var(--mirai-glow);
+  border-color: transparent;
+}
+
+.service-card-modern .learn-more-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top: 1.5rem;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--mirai-accent);
+  opacity: 0;
+  transform: translateX(-10px);
+  transition: all 0.3s ease;
+}
+
+.service-card-modern:hover .learn-more-link {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+/* Section Background Glow */
+.services-glow-bg {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 80%;
+  height: 80%;
+  background: radial-gradient(circle, rgba(139, 92, 246, 0.08) 0%, transparent 70%);
+  pointer-events: none;
+  z-index: -1;
+}
+
+.product-card-image-overlay {
   display: flex;
   align-items: flex-end;
   padding: 1.5rem;

@@ -3,13 +3,31 @@ import Hero from "@/components/Hero";
 import Image from "next/image";
 
 export const metadata: Metadata = {
-  title: "IT Security Services in Hyderabad – Advanced Cybersecurity Solutions",
+  title: "Cybersecurity Services Company India | CCTV Installation Services Hyderabad",
   description:
-    "Protect your business from cyber threats with enterprise-grade IT security solutions in Hyderabad, Miyapur & across India. Secure your data, networks, and systems with expert cybersecurity.",
-  keywords: "Cybersecurity Hyderabad, IT Security Services, Firewall Management, Endpoint Protection, Security Audits, Data Encryption",
-  openGraph: { 
-    title: "IT Security Services in Hyderabad — Mirai Cloud IT Services", 
-    description: "Enterprise-grade Cybersecurity Solutions for Modern Businesses." 
+    "Mirai is a top cybersecurity services company in India. Learn how to secure business network from hackers and get the best cost of CCTV installation for office Hyderabad and AP.",
+  keywords: [
+    "Firewall installation services Hyderabad",
+    "Network security solutions for businesses",
+    "Cybersecurity services company India",
+    "Endpoint security solutions provider",
+    "Business data protection services",
+    "Antivirus solutions for companies",
+    "IT security audit services Hyderabad",
+    "Ransomware protection solutions",
+    "CCTV installation services Hyderabad",
+    "Office surveillance solutions India",
+    "Security camera installation company",
+    "IP camera setup services",
+    "CCTV AMC services Hyderabad",
+    "Business security systems installation",
+    "Remote CCTV monitoring solutions",
+    "how to secure business network from hackers",
+    "cost of CCTV installation for office Hyderabad and AP",
+  ],
+  openGraph: {
+    title: "Cybersecurity & Surveillance Solutions Hyderabad — Mirai Cloud IT Services",
+    description: "Enterprise-grade Cybersecurity & CCTV Solutions for Modern Businesses.",
   },
 };
 
