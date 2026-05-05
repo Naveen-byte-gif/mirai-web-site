@@ -76,7 +76,7 @@ export default function CloudSolutionsPage() {
         description="We offer comprehensive cloud solutions across Office 365, Microsoft Azure, Amazon Web Services (AWS), and Google Cloud Platform (GCP). From deployment to security, we deliver scalable and efficient cloud ecosystems."
       >
         <Image 
-          src="/cloud_solutions_hero_1777189085781.png" 
+          src="/images/Cloud Infrastructure Design & Deployment.png" 
           alt="Cloud Infrastructure" 
           width={600} 
           height={400} 

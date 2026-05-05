@@ -1,5 +1,7 @@
 import type { ReactNode } from "react";
 
+import HeroBackground from "./HeroBackground";
+
 interface HeroProps {
   eyebrow?: string;
   title: string;
@@ -22,6 +24,7 @@ export default function Hero({
       className="mirai-hero"
       style={compact ? { padding: "5rem 0 4rem" } : undefined}
     >
+      <HeroBackground />
       <div className="mirai-hero-grid" />
       <div className="mirai-blob mirai-blob-1" />
       <div className="mirai-blob mirai-blob-2" />

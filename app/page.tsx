@@ -2,6 +2,34 @@ import Link from "next/link";
 import Hero from "@/components/Hero";
 import ServiceCard from "@/components/ServiceCard";
 import CtaBanner from "@/components/CtaBanner";
+import type { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: "Mirai — IT Services Company in Hyderabad | Managed IT Services Provider India",
+  description:
+    "Mirai is a premier IT services company in Hyderabad, providing best IT support company for small business in Hyderabad, managed infrastructure solutions, cloud services, and affordable IT AMC services pricing Hyderabad.",
+  keywords: [
+    "IT services company in Hyderabad",
+    "Managed IT services provider India",
+    "Best IT support services for businesses",
+    "IT infrastructure solutions company",
+    "IT AMC services Hyderabad",
+    "IT support for small business India",
+    "Business IT solutions provider",
+    "IT AMC services for companies",
+    "Annual maintenance contract IT services",
+    "Server maintenance services Hyderabad",
+    "Outsourced IT support India",
+    "Remote IT support services",
+    "Desktop support services company",
+    "best IT support company for small business in Hyderabad",
+    "IT AMC services pricing Hyderabad",
+  ],
+  openGraph: {
+    title: "Mirai — IT Services Company in Hyderabad",
+    description: "Expert IT Support, Cloud Solutions & Infrastructure Management.",
+  },
+};
 
 const services = [
   { icon: "cloud", title: "Cloud Solutions", description: "AWS, Azure & GCP setup, migration and optimisation." },
@@ -95,16 +123,17 @@ export default function HomePage() {
       </section>
 
       {/* Services */}
-      <section className="mirai-section">
+      <section className="mirai-section position-relative overflow-hidden">
+        <div className="services-glow-bg" />
         <div className="container">
-          <div className="text-center mx-auto" style={{ maxWidth: 640 }}>
-            <p className="mirai-eyebrow">What we do</p>
-            <h2 className="mt-2">Our Core Services</h2>
-            <p className="text-muted-mirai mt-3">
-              A complete portfolio of services to design, deploy and manage your IT estate.
+          <div className="text-center mx-auto mb-5" style={{ maxWidth: 700 }}>
+            <p className="mirai-eyebrow">Enterprise Solutions</p>
+            <h2 className="mt-2 fw-bold">Our Core <span className="text-gradient">Services</span></h2>
+            <p className="text-muted-mirai mt-3 fs-5">
+              A complete portfolio of managed IT services designed to power your business growth and digital transformation.
             </p>
           </div>
-          <div className="row g-4 mt-4">
+          <div className="row g-4 mt-2">
             {services.map((s) => (
               <div key={s.title} className="col-12 col-sm-6 col-lg-4">
                 <ServiceCard {...s} />

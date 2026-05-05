@@ -47,7 +47,7 @@ export default function ConnectivityPage() {
         description="Undiscovered events, whether caused by cyberattacks, system failure, or natural disasters, can disrupt your operations. We help you build a resilient infrastructure that protects your data and critical applications."
       >
         <Image 
-          src="/connectivity_solutions_hero_1777189154400.png" 
+          src="/images/Disaster Recovery & Business Continuity.png" 
           alt="Business Continuity" 
           width={600} 
           height={400} 
